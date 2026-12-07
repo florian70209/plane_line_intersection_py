@@ -1,0 +1,14 @@
+[project]
+name = "plane-line-intersection-py"
+version = "0.1.0"
+description = "Find where a 3D line defined by parameters meets a plane defined by an equation."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
